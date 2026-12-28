@@ -6,7 +6,7 @@
 
 
 - 🌱 Self-taught programmer
-- Currently woking in **AI Engineer Intern @ [MGMCRI](https://sbvu.ac.in/mgmcri/):** Building RAG-based admission chatbot systems at scale.
+- Currently working in **AI Engineer Intern @ [MGMCRI](https://sbvu.ac.in/mgmcri/):** Building RAG-based admission chatbot systems at scale.
 - 🚀 Built and deployed an institutional website ([Annoussamy](https://annoussamy.in)), improving information accessibility from **50% to 70%**.
 - ⚡ Optimized [Blog Platform](https://blog-1fcl.onrender.com/) by migrating MySQL BLOB images to object storage → reduced page load from **300s to 6s**.
 - 💻 **90% SDLC ownership** of client applications: System Design, deployment, maintenance, and client communication.
